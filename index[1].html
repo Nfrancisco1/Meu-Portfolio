@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+  	
+  	:root{
+      --primary:#0d6efd; /* bootstrap primary */
+      --muted:#6c757d;
+      --glass: rgba(255,255,255,0.75);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+
+    body{
+       background: #DCDCDC;
+      color:#212529;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+   
+    /* Header / Hero */
+    .hero{
+      padding:2rem -4rem 2rem;
+    }
+    .hero .intro{
+      max-width:720px;
+    }
+
+    .avatar{
+      width:250px;height:300px;border-radius:150px; margin-top: 12px; object-fit:cover;box-shadow:0 10px 30px rgba(13,110,253,0.08);
+    }
+
+    /* Cards */
+    .card-project{
+      transition:transform .25s ease, box-shadow .25s ease;
+      border:0; border-radius:12px;
+    }
+    .card-project:hover{transform:translateY(-6px); box-shadow:0 12px 30px rgba(0,0,0,0.08)}
+
+    /* Skills */
+    .skill-bubble{background:var(--glass); padding:.45rem .7rem; border-radius:999px; margin:.25rem}
+
+    /* Footer */
+    footer{padding:2.5rem 0}
+
+    /* Responsive tweaks */
+    @media (max-width:768px){
+      .avatar{width:120px;height:120px}
+      .hero{padding:3.5rem 0}
+    }
+
+    .descricao {
+  color: black;
+  font-size: 1rem; /* mantém estilo lead */
+}
+
+
+.carousel-inner img {
+  height: 250px;       /* Ajusta conforme quiseres */
+  object-fit: cover;   /* Para a imagem não distorcer */
+  border-radius: 12px; /* Bordas arredondadas */
+}
+
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#" style="color:black;">Nelson José João Francisco</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#about">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projetos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+          <li class="nav-item ms-2"><a href="#contact" class="btn btn-lg" style="background-color: #084251; color: white; border: none;">
+  Contrate-me
+</a>
+</li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-lg-start text-center mb-4 mb-lg-0">
+          <img src="nelo.jpg" alt="avatar" class="avatar">
+          <div class="intro">
+            <h1 class="display-6 fw-bold"><span style="font-size: 1.5rem; color: #084251;">Nelson José João Francisco</span></h1>
+            <p class="lead text-muted">Desenvolvedor Web / Designer / Engenheiro de Software e Analista de Dados(Data Mining e Data Warahouse). Faço aplicações front-end elegantes e back-ends sólidos — transformando ideias em produtos reais.</p>
+            <p>
+              <a class="btn btn-outline-primary me-2" href="#projects">Ver Projetos</a>
+              <a class="btn btn-outline-secondary" href="#contact">Entrar em contacto</a>
+            </p>
+            <div class="mt-3">
+              <small class="text-muted">Localização: Pemba, Moçambique • E-mail: nj564201@gmail.com</small>
+            </div>
+
+
+
+            <!-- CAROUSEL -->
+            <div id="carouselExampleIndicators" class="carousel slide mt-4" data-bs-ride="carousel">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+              </div>
+              <div class="carousel-inner rounded shadow-sm">
+                <div class="carousel-item active">
+                  <img src="Analise de dados.webp" class="d-block w-100" alt="Slide 1">
+                </div>
+                <div class="carousel-item">
+                  <img src="images.jpg" class="d-block w-100" alt="Slide 2">
+                </div>
+                <div class="carousel-item">
+                  <img src="images (3).jpg" class="d-block w-100" alt="Slide 3">
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Anterior</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Próximo</span>
+              </button>
+            </div>
+
+
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card shadow-sm p-4" style=" margin-top: 40px; ">
+            <h5 class="mb-3" style="color: #084251;">Principais Competências</h5>
+            <div class="d-flex flex-wrap align-items-center">
+              <span class="skill-bubble">HTML</span>
+              <span class="skill-bubble">CSS</span>
+              <span class="skill-bubble">JavaScript</span>
+              <span class="skill-bubble">Bootstrap</span>
+              <span class="skill-bubble">Data Warahouse</span>
+              <span class="skill-bubble">Analise de Dados</span>
+              <span class="skill-bubble">SQL</span>
+            </div>
+            <hr style="border: 2px solid #084251;">
+
+            <h6 class="mb-2">Resumo</h6>
+            <p class="text-muted small">Tenho experiência em criar UIs responsivas, criar componentes reutilizáveis, e integrar APIs REST, para alem disso, tambem possui habilidades na area de Analise de Dados, especificmente na area de Data Warahouse. Trabalho bem em equipas e gosto de aprender novas tecnologias.</p>
+            <div class="mt-3 d-flex gap-2">
+              <a class="btn btn-outline-dark btn-sm" href="cv.pdf" target="_blank">CV (PDF)</a>
+              <a class="btn btn-outline-dark btn-sm" href="https://github.com/nelsonjoao" target="_blank">GitHub</a>
+
+            </div>
+          </div>
+
+           <div class="card shadow-sm p-4 border-0" style="margin-top: 10px; background: #f9f9f9; border-left: 6px solid #084251; border-radius: 5px;">
+          <h5 class="mb-3 fw-bold" style="color: #084251;">Biografia & Gostos</h5>
+          <h6 class="mb-3 text-uppercase" style="color: #6c757d; letter-spacing: 1px;">Myself</h6>
+          <p class="text-muted" style="font-size: 0.90rem; line-height: 1.6;">
+            Sou apaixonado por <span style="color:#084251; font-weight:600;">tecnologia</span> e pelo desenvolvimento de 
+            soluções digitais. Desde cedo, tive interesse em compreender como os sistemas funcionam e 
+            como podem ser aplicados para resolver problemas reais. <br><br>
+            Gosto de explorar novas linguagens de programação, aprender metodologias de análise de dados 
+            e acompanhar as inovações em <span style="color:#084251; font-weight:600;">Inteligência Artificial</span>. <br><br>
+            Nos meus tempos livres, aprecio <em>leitura</em>, <em>música</em> e trabalhos criativos que estimulam a imaginação.  
+            Acredito no aprendizado contínuo e no poder da <strong>colaboração em equipa</strong>.
+          </p>
+        </div>
+
+
+
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h3>Sobre Mim</h3>
+          <p class="text-muted">Sou um profissional de tecnologia apaixonado por desenvolver soluções web e aplicações empresariais robustas e elegantes. Com mais de 3 anos de experiência em desenvolvimento front-end e back-end, análise de dados, data warehouse e Inteligencia Artificial, transformo ideias em produtos reais. Tenho experiência em criar interfaces responsivas, componentes reutilizáveis e integrar APIs, sempre focado em qualidade, performance e usabilidade. Procuro projetos desafiantes onde possa aplicar minhas habilidades e aprender novas tecnologias.</p>
+          <ul class="list-unstyled text-muted">
+            <li><strong>Formação:</strong> Licenciatura em Engenharia Informática</li>
+            <li><strong>Interesses:</strong> UX, performance web, acessibilidade, Analise de Dados e IA.</li>
+            <li><strong>Disponibilidade:</strong> Freelancer / Full-time</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-sm-6" >
+              <div class="card p-3 h-100" style="background-color: #084251;">
+                <h6 class="mb-2" style="color: white;">Experiência</h6>
+                <p class="descricao">+3 anos a desenvolver soluções web e aplicações empresariais.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="card p-3 h-100" style="background-color: #084251;">
+                <h6 class="mb-2" style="color: white;>Idiomas</h6>
+                <p class="small text-muted mb-0">Português (nativo), Inglês (avançado)</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="card p-3 h-100" style="background-color: #084251;">
+                <h6 class="mb-2" style="color: white;>Educação</h6>
+                <p class="small text-muted mb-0">Universidade Lurio — Engenharia Informática</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="card p-3 h-100" style="background-color: #084251;">
+                <h6 class="mb-2" style="color: white;>Contato Rápido</h6>
+                <p class="small text-muted mb-0">Telefone: +258 849084071</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-5 bg-white">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="mb-0">Projetos</h3>
+        <div>
+          <div class="btn-group" role="group" aria-label="Filtros">
+            <button class="btn btn-outline-secondary btn-sm" onclick="filterProjects('all')">Todos</button>
+            <button class="btn btn-outline-secondary btn-sm" onclick="filterProjects('web')">Data Warehouse</button>
+             <button class="btn btn-outline-secondary btn-sm" onclick="filterProjects('ia')">IA</button>
+            <button class="btn btn-outline-secondary btn-sm" onclick="filterProjects('design')">Desenv. Web</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="row g-4" id="projectsGrid">
+        <!-- Project example card -->
+        <div class="col-md-6 col-lg-4 project-item" data-type="web">
+          <div class="card card-project h-100">
+            <img src="Analise de dados.webp" class="card-img-top" alt="Projeto 1">
+            <div class="card-body">
+              <h5 class="card-title">Data Warehouse</h5>
+              <p class="card-text text-muted small">Implementação de um Data Warehouse completo para...</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <a href="#" class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#projectModal" onclick="openProjectModal(1)">Ver</a>
+                </div>
+                <small class="text-muted">Data Maning •  Data Warehouse</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-type="ia">
+          <div class="card card-project h-100">
+            <img src="ia.jpg" class="card-img-top" alt="Projeto 2">
+            <div class="card-body">
+              <h5 class="card-title">Inteligencia Artificial</h5>
+              <p class="card-text text-muted small">Sistema de Inteligência Artificial para análise de...</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <a href="#" class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#projectModal" onclick="openProjectModal(2)">Ver</a>
+                </div>
+                <small class="text-muted">Machine Learning • Deep Learning • Neural Networks</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-type="design">
+          <div class="card card-project h-100">
+            <img src="images.jpg" class="card-img-top" alt="Projeto 3">
+            <div class="card-body">
+              <h5 class="card-title">Desenvolvimento Web</h5>
+              <p class="card-text text-muted small">Transformo ideias em soluções web e aplicações...</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <a href="#" class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#projectModal" onclick="openProjectModal(3)">Ver</a>
+                <small class="text-muted">HTML • CSS  • Bootstrap  • JS</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mais cards de projeto (duplique e edite) -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Detalhes do Projeto</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body" id="modalBody">
+          <!-- preenchido por JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-5">
+    <div class="container"  style="background-color: #084251;">
+      <div class="row g-4" style="color:white;">
+        <div class="col-lg-6">
+          <h3>Contacto</h3>
+          <p style="color:#B7D5E5;">Quer trabalhar comigo ou tem uma pergunta? Envie uma mensagem.</p>
+          <ul class="list-unstyled text-muted small">
+            <li style="color:white;"><strong style="color:black">Email:</strong> nj564201@gmail.com</li>
+            <li style="color:white;"><strong style="color:black">Telefone:</strong> +258 849084071</li>
+            <li style="color:white;"><strong style="color:black">Local:</strong> Pemba, Moçambique</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+              <form id="contactForm" action="https://formspree.io/f/{form_id}" method="POST" class="card p-3" style="background-color: #3c3c3c; margin-bottom: 20px;">
+                <div class="mb-3">
+                  <label class="form-label" style="color: white;">Nome</label>
+                  <input type="text" name="name" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" style="color: white;">Email</label>
+                  <input type="email" name="email" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label" style="color: white;">Mensagem</label>
+                  <textarea name="message" class="form-control" rows="4" required></textarea>
+                </div>
+                <button class="btn" type="submit" style="background-color: #084251; color: white;">Enviar</button>
+              </form>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-light">
+    <div class="container d-flex justify-content-between align-items-center">
+      <small class="text-muted">© <span id="year"></span> Nelson José João Francisco. Todos os direitos reservados.</small>
+      <div>
+        <a class="text-muted me-3" href="#">LinkedIn</a>
+        <a class="btn btn-outline-dark btn-sm" href="https://github.com/nelsonjoao" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap + Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Atualiza o ano no footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scroll para âncoras
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e){
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target){
+          e.preventDefault();
+          target.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      });
+    });
+
+    // Filtro simples de projetos
+    function filterProjects(type){
+      const items = document.querySelectorAll('.project-item');
+      items.forEach(i=>{
+        if(type==='all' || i.dataset.type===type) i.style.display='block'; else i.style.display='none';
+      });
+    }
+
+    // Conteúdo para o modal (exemplo). Substitua pelos seus dados.
+   const projectData = {
+  1: {
+    title:'Data Warehouse — Projeto 1',
+    desc:'Implementação de um Data Warehouse completo para análise de vendas e performance empresarial. Inclui ETL, integração de múltiplas fontes de dados e dashboards interativos para tomada de decisão estratégica.',
+    img:'Analise de dados.webp'
+  },
+  2: {
+    title:'Inteligência Artificial — Projeto 2',
+    desc:'Sistema de Inteligência Artificial para análise de dados e automação de processos. Inclui modelos preditivos, dashboards interativos e integração com APIs, oferecendo soluções práticas e escaláveis.',
+    img:'ia.jpg'
+  },
+  3: {
+    title:'Desenvolvimento Web — Projeto 3',
+    desc:'Transformo ideias em soluções web e aplicações empresariais robustas e elegantes. Tenho experiência em front-end, back-end e análise de dados, entregando produtos funcionais de alta qualidade, com foco em usabilidade e inovação.',
+    img:'images.jpg'
+  },
+};
+
+
+    function openProjectModal(id){
+      const data = projectData[id];
+      const modalBody = document.getElementById('modalBody');
+      modalBody.innerHTML = `
+        <img src="${data.img}" alt="${data.title}" class="img-fluid mb-3 rounded">
+        <h5>${data.title}</h5>
+        <p class="text-muted">${data.desc}</p>
+      `;
+    }
+
+    // Exemplo de submissão de formulário (apenas front-end)
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const status = document.getElementById('formStatus');
+
+      if(!name || !email || !message){
+        status.textContent = 'Por favor preencha todos os campos.';
+        return;
+      }
+
+      // Aqui podes integrar com um serviço real (email, API, Formspree, Netlify Forms, etc.)
+      status.textContent = 'A enviar...';
+      setTimeout(()=>{
+        status.textContent = 'Mensagem enviada com sucesso! Obrigado.';
+        this.reset();
+      }, 900);
+    });
+
+  </script>
+</body>
+</html>
